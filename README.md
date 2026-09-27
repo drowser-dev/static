@@ -1,6 +1,6 @@
-# Drowser releases
+# Bew releases
 
-Official macOS downloads and release assets for Drowser.
+Official macOS downloads and release assets for Bew.
 
 - [Download the latest version](https://github.com/drowser-dev/static/releases/latest)
 - [Signed update feed](https://github.com/drowser-dev/static/releases/latest/download/appcast.xml)
